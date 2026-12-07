@@ -1,7 +1,7 @@
 
 // Author    KMS - Martin Dubois, P. Eng.
-// Copyright (C) 2023 KMS
-// License   http://www.apache.org/licenses/LICENSE-2.0
+// Copyright (C) 2023-2026 KMS
+// License   MIT-O https://opensource.org/license/mit-0
 // Product   KMS-Framework
 // File      KMS-A/Thread_Gate_L.cpp
 

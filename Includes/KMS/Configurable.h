@@ -1,5 +1,5 @@
 
-// License   http://www.apache.org/licenses/LICENSE-2.0
+// License   MIT-O https://opensource.org/license/mit-0
 // Product   KMS-Framework
 // Library   KMS-A
 

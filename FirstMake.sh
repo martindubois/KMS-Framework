@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # Author    KMS - Martin Dubois, P. Eng.
-# Copyright (C) 2025 KMS
-# License   http://www.apache.org/licenses/LICENSE-2.0
+# Copyright (C) 2025-2026 KMS
+# License   MIT-O https://opensource.org/license/mit-0
 # Product   KMS-Framework
 # File      FirstMake.sh
 
