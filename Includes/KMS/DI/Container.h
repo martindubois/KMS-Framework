@@ -14,9 +14,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class Container : public Object
         {
 

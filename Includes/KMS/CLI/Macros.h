@@ -20,9 +20,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace CLI
     {
 
+        /// \deprecated
         class Macro
         {
 
@@ -40,6 +42,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class Macros : public Module
         {
 

@@ -62,7 +62,7 @@ namespace KMS
             /// \brief Destructor
             ~Redirection();
 
-            /// \bried Redirect
+            /// \brief Redirect
             void Redirect();
 
             /// \brief Restore normal standard output

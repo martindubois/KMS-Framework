@@ -17,9 +17,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class NetAddressRange final : public String_Expand
         {
 

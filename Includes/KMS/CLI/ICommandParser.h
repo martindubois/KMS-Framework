@@ -9,11 +9,13 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace CLI
     {
 
         class CommandLine;
 
+        /// \deprecated
         class ICommandParser
         {
 

@@ -13,9 +13,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace Cfg
     {
 
+        /// \deprecated
         class MetaData : public DI::MetaData
         {
 

@@ -76,7 +76,7 @@ KMS_TEST(Proc_Browser_Fail, "Auto", sTest_Fail)
         lB.mPrefered.Set("INVALID");
         KMS_TEST_ASSERT(false);
     }
-    KMS_TEST_CATCH(RESULT_INVALID_NAME);
+    KMS_TEST_CATCH(RESULT_INVALID_ENUM_NAME);
 }
 
 KMS_TEST(Proc_Browser_Interactive, "Interactive", sTest_Interactive)

@@ -15,9 +15,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class ValueModule : public CLI::Module
         {
 

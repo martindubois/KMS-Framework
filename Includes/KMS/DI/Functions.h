@@ -10,6 +10,7 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 

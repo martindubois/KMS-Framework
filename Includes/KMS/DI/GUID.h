@@ -19,9 +19,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class GUID_Ptr : public Value
         {
 
@@ -51,6 +53,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class GUID final : public GUID_Ptr
         {
 

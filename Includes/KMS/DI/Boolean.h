@@ -17,9 +17,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class Boolean_Ptr : public Value
         {
 
@@ -51,6 +53,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class Boolean final : public Boolean_Ptr
         {
 

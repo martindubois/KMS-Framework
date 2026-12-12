@@ -41,9 +41,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class Value : public Object
         {
 

@@ -59,7 +59,6 @@ namespace KMS
         /// \param aPtr Instance to assign
         void operator = (const ICallback *aPtr);
 
-        /// \param Set the internal pointer to nullptr
         void Clear();
 
         /// \retval false The pointer is `nullptr`

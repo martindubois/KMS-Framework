@@ -18,9 +18,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class Array : public Container
         {
 

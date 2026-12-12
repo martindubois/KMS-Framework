@@ -21,9 +21,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class String_Ptr : public Value
         {
 
@@ -59,6 +61,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class String : public String_Ptr
         {
 

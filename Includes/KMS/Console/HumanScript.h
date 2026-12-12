@@ -48,8 +48,8 @@ namespace KMS
             void Line(const char* aLine);
 
             /// \brief Wait for response
-            /// \param aDefault  The default response. See `RESULT_...`
-            /// \param aResponse Possible responses. See `RESULTS_...`
+            /// \param aDefault   The default response. See `RESULT_...`
+            /// \param aResponses Possible responses. See `RESULTS_...`
             /// \retval RESULT_ABORT
             /// \retval RESULT_ERROR
             /// \retval RESULT_NO

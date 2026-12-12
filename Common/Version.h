@@ -15,9 +15,9 @@
 // Constants
 // //////////////////////////////////////////////////////////////////////////
 
-#define VERSION_RC  1,3,13,0
-#define VERSION_STR "1.3.13.0"
+#define VERSION_RC  1,3,14,0
+#define VERSION_STR "1.3.14.0"
 
 #ifdef __cplusplus
-    KMS_VERSION("dev");
+    KMS_VERSION("");
 #endif

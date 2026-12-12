@@ -13,9 +13,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace CLI
     {
 
+        /// \deprecated
         class Module : public ICommandParser
         {
 

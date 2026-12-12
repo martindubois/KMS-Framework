@@ -48,7 +48,7 @@ namespace KMS
         /// \param aOut The output stream
         void Display(std::ostream& aOut);
 
-        /// \parm aIndex The argument index
+        /// \param aIndex The argument index
         void IncUseCount(unsigned int aIndex);
 
         /// \brief Remove used arguments

@@ -19,11 +19,13 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
         class MetaData;
 
+        /// \deprecated
         class Dictionary : public Container
         {
 
@@ -63,6 +65,7 @@ namespace KMS
 
         // Internal
 
+            /// \deprecated
             class Entry : public Ptr_OF<DI::Object>
             {
 

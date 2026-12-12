@@ -19,9 +19,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         template <typename T, const char** N>
         class Enum_Ptr : public Value
         {
@@ -56,6 +58,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         template <typename T, const char** N>
         class Enum final : public Enum_Ptr<T, N>
         {

@@ -17,9 +17,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         template <typename T>
         class Int_Ptr : public Value
         {
@@ -55,6 +57,8 @@ namespace KMS
             Radix mRadix;
 
         };
+
+        /// \deprecated
         template <typename T>
         class Int final : public Int_Ptr<T>
         {

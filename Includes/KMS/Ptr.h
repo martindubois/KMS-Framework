@@ -192,11 +192,11 @@ namespace KMS
 
     // Internal
 
-        /// \param aSet The value passed here is reset to `nullptr` when the
-        ///             method returns.
-        ///             If aSet is responsible for deleting the `T` instance,
-        ///             the current instance become responsible for deleting
-        ///             the `T` instance.
+        /// \param aIn The value passed here is reset to `nullptr` when the
+        ///            method returns.
+        ///            If aIn is responsible for deleting the `T` instance,
+        ///            the current instance become responsible for deleting
+        ///            the `T` instance.
         /// \note This method can cause previous pointed `T` instance to be
         ///       deleted.
         Ptr_OF(const Ptr_OF& aIn);

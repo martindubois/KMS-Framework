@@ -20,9 +20,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace CLI
     {
 
+        /// \deprecated
         class Tool : public DI::Dictionary, public ICommandParser
         {
 

@@ -12,6 +12,9 @@
 #include <string.h>
 #include <unistd.h>
 
+// ===== System =============================================================
+#include <sys/stat.h>
+
 // Data types
 // //////////////////////////////////////////////////////////////////////////
 
@@ -23,6 +26,8 @@ typedef int SOCKET;
 #define INVALID_HANDLE_VALUE (-1)
 #define INVALID_SOCKET       (-1)
 #define SB_BOTH              SHUT_RDWR
+
+#define _S_IFDIR S_IFDIR
 
 // Macros
 // //////////////////////////////////////////////////////////////////////////
@@ -38,6 +43,8 @@ typedef int SOCKET;
 
 #define _dup  dup
 #define _dup2 dup2
+
+#define _stat stat
 
 // ===== ..._s ==============================================================
 

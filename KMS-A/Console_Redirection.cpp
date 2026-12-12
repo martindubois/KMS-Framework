@@ -41,7 +41,7 @@ namespace KMS
         // Public
         // //////////////////////////////////////////////////////////////////
 
-        const File::Folder Redirection::FOLDER_DEFAULT = File::Folder::CURRENT;
+        const File::Folder Redirection::FOLDER_DEFAULT(File::Folder::Id::CURRENT);
 
         File::Folder Redirection::sFolder = FOLDER_DEFAULT;
 

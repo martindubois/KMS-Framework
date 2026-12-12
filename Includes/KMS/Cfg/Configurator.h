@@ -23,10 +23,11 @@
 
 namespace KMS
 {
-    /// \brief Deprecated
+    /// \deprecated
     namespace Cfg
     {
 
+        /// \deprecated
         class Configurator final
         {
 

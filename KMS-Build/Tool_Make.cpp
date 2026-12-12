@@ -105,13 +105,10 @@ namespace Tool_Make
 
 T_Make::T_Make(const Config& aCfg, const char* aConfiguration, const char* aProcessor)
     : Tool("Make")
-    , mLogCfg(&Dbg::gLog)
 {
     mConfigurator.SetSilence(Build::Make::SILENCE);
 
     mConfigurator.AddConfigurable(&mMake);
-
-    mConfigurator.AddConfigurable(&mLogCfg);
 
     mConfigurator.ParseFile(File::Folder::CURRENT, "KMS-Build" FILE_EXT_CFG);
     mConfigurator.ParseFile(File::Folder::CURRENT, "KMS-Make"  FILE_EXT_CFG);

@@ -17,11 +17,13 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace CLI
     {
 
         class CommandLine;
 
+        /// \deprecated
         class InstanceList_Base
         {
 
@@ -116,6 +118,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         template <typename T>
         class InstanceList : public InstanceList_Base
         {

@@ -17,9 +17,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         template <typename T>
         class UInt_Ptr : public Value
         {
@@ -58,6 +60,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         template <typename T>
         class UInt final : public UInt_Ptr<T>
         {

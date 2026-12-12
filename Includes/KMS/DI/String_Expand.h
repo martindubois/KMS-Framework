@@ -17,9 +17,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class String_Expand_Ptr : public String_Ptr
         {
 
@@ -37,6 +39,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class String_Expand : public String
         {
 

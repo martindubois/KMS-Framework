@@ -19,9 +19,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class File_Ptr : public String_Expand
         {
 
@@ -60,6 +62,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class File final : public File_Ptr
         {
 

@@ -21,7 +21,7 @@ namespace KMS
 
         const char* Channel::EDGE_TYPE_NAMES[] = { "BOTH", "FALLING", "NONE", "RAISING" };
 
-        const Graph::Color      Channel::COLOR_DEFAULT      = Graph::Color::RED;
+        const Graph::Color      Channel::COLOR_DEFAULT(0x00ff0000);
         const Channel::EdgeType Channel::EDGE_TYPE_DEFAULT  = Channel::EdgeType::BOTH;
         const double            Channel::SCALE_Y_DEFAULT    = 1.0;
         const double            Channel::TRIG_LEVEL_DEFAULT = 1.0;

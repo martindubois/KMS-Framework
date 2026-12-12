@@ -17,9 +17,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         class Folder_Ptr : public String_Expand
         {
 
@@ -52,6 +54,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         class Folder final : public Folder_Ptr
         {
 

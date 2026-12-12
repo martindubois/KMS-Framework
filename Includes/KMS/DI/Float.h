@@ -16,9 +16,11 @@
 
 namespace KMS
 {
+    /// \deprecated
     namespace DI
     {
 
+        /// \deprecated
         template <typename T>
         class Float_Ptr : public Value
         {
@@ -51,6 +53,7 @@ namespace KMS
 
         };
 
+        /// \deprecated
         template <typename T>
         class Float final : public Float_Ptr<T>
         {

@@ -130,19 +130,19 @@ namespace KMS
             /// \param aFunction The source function name
             /// \param aLine     The source line
             /// \param aLevel
-            /// \param aFlag
+            /// \param aFlags
             /// \see FLAG_USER_REDUNDANT WriteData WriteException WriteMessage
             void WriteEntry(const char* aFile, const char* aFunction, unsigned int aLine, Level aLevel, unsigned int aFlags = 0);
 
             /// \brief Write an exception
             /// \param aException
-            /// \param aFlag
+            /// \param aFlags
             /// \see FLAG_USER_REDUNDANT WriteEntry
             void WriteException(const Exception& aException, unsigned int aFlags = 0);
 
             /// \brief Write a message
             /// \param aMsg
-            /// \param aFlag
+            /// \param aFlags
             /// \see FLAG_USER_REDUNDANT WriteEntry
             void WriteMessage(const char* aMsg, unsigned int aFlags = 0);
 
